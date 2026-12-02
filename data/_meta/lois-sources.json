@@ -1,13 +1,13 @@
 {
   "scrutins": {
-    "lastModified": "Wed, 02 Dec 2026 05:25:47 GMT",
-    "etag": "\"1e2feb6-6619fe01c61c8\"",
-    "length": "31653558"
+    "lastModified": "Wed, 02 Dec 2026 17:26:51 GMT",
+    "etag": "\"1e38260-661a9f2cb0570\"",
+    "length": "31687264"
   },
   "dossiers": {
-    "lastModified": "Wed, 02 Dec 2026 01:16:43 GMT",
-    "etag": "\"af2781-6619c655aeb39\"",
-    "length": "11478913"
+    "lastModified": "Wed, 02 Dec 2026 17:16:34 GMT",
+    "etag": "\"afc123-661a9ce0ddeb4\"",
+    "length": "11518243"
   },
   "organes": {
     "lastModified": "Wed, 02 Dec 2026 02:50:37 GMT",
