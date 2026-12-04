@@ -5,9 +5,9 @@
     "length": "31915820"
   },
   "dossiers": {
-    "lastModified": "Fri, 04 Dec 2026 07:16:33 GMT",
-    "etag": "\"b05f97-661c9a7e51781\"",
-    "length": "11558807"
+    "lastModified": "Fri, 04 Dec 2026 17:16:37 GMT",
+    "etag": "\"b07be4-661d209ec6b27\"",
+    "length": "11566052"
   },
   "organes": {
     "lastModified": "Fri, 04 Dec 2026 02:50:41 GMT",
@@ -16,7 +16,7 @@
   },
   "senat": {
     "lastModified": "Fri, 04 Dec 2026 02:41:35 GMT",
-    "etag": "\"289b-faad08-661c5d08395c0\"",
+    "etag": "\"1acd3-faad08-661c5d08395c0\"",
     "length": "16428296"
   }
 }
