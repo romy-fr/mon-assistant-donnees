@@ -1,7 +1,7 @@
 {
   "scrutins": {
-    "lastModified": "Fri, 11 Dec 2026 11:26:40 GMT",
-    "etag": "\"1e955de-66259f743d6b7\"",
+    "lastModified": "Fri, 11 Dec 2026 17:26:05 GMT",
+    "etag": "\"1e955de-6625efca124ce\"",
     "length": "32069086"
   },
   "dossiers": {
@@ -16,7 +16,7 @@
   },
   "senat": {
     "lastModified": "Fri, 11 Dec 2026 02:27:58 GMT",
-    "etag": "\"3801-fba871-6625270b4c780\"",
+    "etag": "\"1acda-fba871-6625270b4c780\"",
     "length": "16492657"
   }
 }
