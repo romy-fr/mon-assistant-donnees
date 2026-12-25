@@ -1,7 +1,7 @@
 {
   "scrutins": {
-    "lastModified": "Thu, 24 Dec 2026 11:26:57 GMT",
-    "etag": "\"1edde3d-6635f7c33b3eb\"",
+    "lastModified": "Fri, 25 Dec 2026 05:26:49 GMT",
+    "etag": "\"1edde3d-6636e921dfb99\"",
     "length": "32366141"
   },
   "dossiers": {
@@ -10,13 +10,13 @@
     "length": "11745749"
   },
   "organes": {
-    "lastModified": "Thu, 24 Dec 2026 02:50:42 GMT",
-    "etag": "\"4aa7e3-6635845f2c511\"",
-    "length": "4892643"
+    "lastModified": "Fri, 25 Dec 2026 02:50:39 GMT",
+    "etag": "\"4aa7ca-6636c639ed6f8\"",
+    "length": "4892618"
   },
   "senat": {
-    "lastModified": "Thu, 24 Dec 2026 02:32:24 GMT",
-    "etag": "\"289b-fc715b-66358047f7e00\"",
-    "length": "16544091"
+    "lastModified": "Fri, 25 Dec 2026 02:16:58 GMT",
+    "etag": "\"1acd8-fc6cc6-6636beb253a80\"",
+    "length": "16542918"
   }
 }
